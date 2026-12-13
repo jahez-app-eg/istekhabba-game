@@ -5,3 +5,5 @@
 - **Godot XR Tools, CC0 hand model** by DigitalN8m4r3 / Miodrag Sejic, with a compatible grip pose from the MIT-licensed tool set: https://github.com/GodotVR/godot-xr-tools/tree/master/addons/godot-xr-tools/hands . See the original licence notices in `art/grip/`.
 - **Noto Sans Arabic UI and Noto Kufi Arabic**: SIL Open Font License 1.1. Licence in `art/OFL-Noto.txt`.
 - Street layout, facades, icon, interface, and sound effects made for this game. Godot: https://godotengine.org/license/ .
+
+- DejaVu Sans fallback: see DejaVu-LICENSE.txt.

@@ -160,7 +160,7 @@ const Preloader = /** @constructor */ function () { // eslint-disable-line no-un
 			loaded: 0,
 			done: false,
 		};
-		const url = file.endsWith('.wasm') ? 'engine.pack' : file.endsWith('.pck') ? 'game.pack' : file;
+		const url = file.endsWith('.wasm') ? 'engine.pack' : file.endsWith('.pck') ? 'game-v010-fontfix.pack' : file;
         return fetch(url).then(function (response) {
 			if (!response.ok) {
 				return Promise.reject(new Error(`Failed loading file '${file}'`));
